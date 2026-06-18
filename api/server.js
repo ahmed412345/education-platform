@@ -7,24 +7,24 @@ import cookieParser from "cookie-parser";
 import express from "express";
 const app = express();
 
-import mongoConnect from "./dist/config/connectDB.js";
+import mongoConnect from "./config/connectDB.js"
 
 
-import courseRouter from "./dist/routes/course.route.js";
+import courseRouter from "./routes/course.route.js";
 
-import lessonRouter from "./dist/routes/lesson.route.js";
+import lessonRouter from "./routes/lesson.route.js";
 
-import bookRouter from "./dist/routes/book.route.js";
+import bookRouter from "./routes/book.route.js";
 
-import userRouter from "./dist/routes/user.route.js";
+import userRouter from "./routes/user.route.js";
 
-import meRouter from "./dist/routes/me.route.js";
+import meRouter from "./routes/me.route.js";
 
-import managementRouter from "./dist/routes/userM.route.js";
+import managementRouter from "./routes/userM.route.js";
 
-import youtubeRouter from "./dist/routes/youtube.route.js";
+import youtubeRouter from "./routes/youtube.route.js";
 
-import errorMiddleware from "./dist/middleware/error.js";
+import errorMiddleware from "./middleware/error.js";
 
 
 
